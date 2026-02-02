@@ -1,0 +1,20 @@
+
+services:
+  detector:
+    build: ./services/detector
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./.env
+  ingestor:
+    build: ./services/ingestor
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./.env
+  ui:
+    build: ./services/ui
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./.env
